@@ -54,9 +54,9 @@ int main(int argc, char* argv[]) {
 
     // TODO: Uncomment the code below to pass the first stage
 	//
-	// int client_fd = accept(server_fd, (struct sockaddr *) &client_addr, &client_addr_len);
-	// printf("Client connected\n");
-	// close(client_fd);
+	int client_fd = accept(server_fd, (struct sockaddr *) &client_addr, &client_addr_len);
+	printf("Client connected\n");
+	close(client_fd);
 	
 	close(server_fd);
 	return 0;
